@@ -103,7 +103,7 @@ To contribute to innovative software solutions by leveraging my Full Stack Devel
 
 ## 🌐 Connect With Me
 
-🌍 Portfolio: https://github.com/dharshika29
+🌍 Portfolio: https://dharshikas-portfolio-2908.netlify.app/
 
 📧 Email: [sdharshika00@gmail.com](mailto:sdharshika00@gmail.com)
 
