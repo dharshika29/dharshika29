@@ -103,9 +103,7 @@ To contribute to innovative software solutions by leveraging my Full Stack Devel
 
 ## 🌐 Connect With Me
 
-💼 LinkedIn: Add Your LinkedIn URL Here
-
-🌍 Portfolio: Add Your Portfolio URL Here
+🌍 Portfolio: https://github.com/dharshika29
 
 📧 Email: [sdharshika00@gmail.com](mailto:sdharshika00@gmail.com)
 
