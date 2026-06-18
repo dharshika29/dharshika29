@@ -2,7 +2,6 @@
 
 ### 💻 Full Stack Developer | MERN Stack Enthusiast | Problem Solver
 
-<img align="right" alt="coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 Passionate Full Stack Developer with hands-on experience in building scalable, responsive, and user-centric web applications. I enjoy transforming ideas into real-world digital solutions using modern web technologies. My focus is on creating seamless user experiences, writing clean code, and continuously improving my technical expertise.
 
@@ -76,15 +75,7 @@ Passionate Full Stack Developer with hands-on experience in building scalable, r
 
 ---
 
-## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dharshika29\&show_icons=true\&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dharshika29\&layout=compact)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dharshika29)
-
----
 
 ## 💡 Core Strengths
 
